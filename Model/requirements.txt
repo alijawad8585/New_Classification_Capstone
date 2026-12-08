@@ -1,0 +1,13 @@
+# Install a PyTorch build compatible with the target CUDA runtime for GPU training.
+torch>=2.6,<3
+transformers==4.55.4
+tokenizers==0.21.4
+accelerate>=1.0,<2
+sentencepiece==0.2.1
+huggingface-hub==0.36.2
+safetensors
+scikit-learn
+numpy
+pandas
+matplotlib
+tqdm
