@@ -24,27 +24,7 @@ This notebook shows a **step-by-step, reproducible workflow** to turn raw scrape
 
 
 
-## 🧭 Pipeline at a Glance
 
-```mermaid
-flowchart LR
-    A[📥 Load CSV / Excel] --> B[🔍 Profile raw data]
-    B --> C[🏷️ Standardize and merge columns]
-    C --> D[🧼 Normalize missing values and whitespace]
-    D --> E[✂️ Clean HTML and text]
-    E --> F[🔗 Validate URLs]
-    F --> G[🕒 Parse timestamps to UTC]
-    G --> H[📏 Length and quality features]
-    H --> I[♻️ Detect duplicates]
-    I --> J[🚦 Quality flags]
-    J --> K{Split}
-    K --> L[✅ clean]
-    K --> M[🔎 review]
-    K --> N[❌ rejected]
-    L --> O[💾 Export and reports]
-    M --> O
-    N --> O
-```
 
 ---
 
