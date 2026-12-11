@@ -1,6 +1,6 @@
 # Combined Articles Dataset
 
-This README documents `new_data_all_combined.csv`. The profile was computed from the complete CSV on 2026-12-06. Other CSV files in this folder are outside this profile.
+This README documents `new_data_all_combined.csv`. 
 
 ## Overview
 
