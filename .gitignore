@@ -15,3 +15,9 @@ venv/
 *.parquet
 summarized_data.json
 
+
+# Frontend
+node_modules/
+dist/
+.vercel/
+*.tsbuildinfo
